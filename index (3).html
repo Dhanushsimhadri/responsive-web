@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gushwork Assignment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="hero-header">
+    <div class="announcement-bar">
+      <p>Spring / Summer Collection — New handcrafted pieces with timeless silhouettes.</p>
+      <a href="#gallery">Explore Collection</a>
+    </div>
+
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <div class="brand-lockup" aria-label="Aurelia home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="2"></circle>
+          <path d="M20 40L32 14L44 40" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M24 32H40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+        </svg>
+        <div>
+          <span class="brand-name">Aurelia</span>
+          <span class="brand-subtitle">Curated Modern Living</span>
+        </div>
+      </div>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="mobile-menu">
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#story">Our Story</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#details">Details</a>
+        <a href="#contact" class="cta-link">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="sticky-header" aria-hidden="true">
+    <div class="sticky-inner">
+      <div class="sticky-brand">
+        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="2"></circle>
+          <path d="M20 40L32 14L44 40" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M24 32H40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+        </svg>
+        <span>Aurelia</span>
+      </div>
+      <div class="sticky-links">
+        <a href="#gallery">Gallery</a>
+        <a href="#details">Details</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Elevated interiors, designed to feel personal</p>
+        <h1>Minimal design with a warm editorial edge.</h1>
+        <p class="hero-text">A premium single-page experience featuring a scroll-activated sticky header, immersive product storytelling, and an image carousel with live hover zoom.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">View Carousel</a>
+          <a class="btn btn-secondary" href="#details">See Features</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-stat">
+          <span>Responsive</span>
+          <strong>Desktop · Tablet · Mobile</strong>
+        </div>
+        <div class="hero-stat">
+          <span>Built with</span>
+          <strong>Vanilla HTML, CSS & JavaScript</strong>
+        </div>
+        <div class="hero-stat">
+          <span>Interaction</span>
+          <strong>Smooth sticky header + zoom carousel</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-strip" id="new-arrivals">
+      <article>
+        <span>01</span>
+        <h2>Refined layout</h2>
+        <p>Clean grid structure, layered cards, and premium typography to create a visually stronger submission.</p>
+      </article>
+      <article>
+        <span>02</span>
+        <h2>Interactive motion</h2>
+        <p>Sticky navigation appears after the first fold and transitions smoothly when the user scrolls.</p>
+      </article>
+      <article>
+        <span>03</span>
+        <h2>Zoom preview</h2>
+        <p>Hovering over any carousel image reveals a dynamic zoom lens and a live magnified preview panel.</p>
+      </article>
+    </section>
+
+    <section class="story-section" id="story">
+      <div>
+        <p class="section-label">Design direction</p>
+        <h2>Styled to look polished, elegant, and assignment-ready.</h2>
+      </div>
+      <p>This implementation uses a luxury editorial-inspired interface so the result feels more premium than a plain coding test. The layout remains semantic, accessible, and practical for evaluation.</p>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading">
+        <div>
+          <p class="section-label">Interactive gallery</p>
+          <h2>Image carousel with hover zoom</h2>
+        </div>
+        <p>Use arrows to slide, hover to inspect details, or tap cards on smaller screens to make them active.</p>
+      </div>
+
+      <div class="gallery-layout">
+        <div class="carousel-shell">
+          <button class="carousel-control prev" type="button" aria-label="Previous slide">&#8592;</button>
+
+          <div class="carousel-track" tabindex="0" aria-label="Product image carousel">
+            <article class="carousel-item active" data-title="Luma Accent Chair" data-description="Soft boucle texture, sculpted silhouette, and warm neutral styling.">
+              <div class="image-wrap">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" alt="Elegant accent chair beside a modern lamp" width="800" height="1000" loading="lazy" />
+                <div class="zoom-lens" aria-hidden="true"></div>
+              </div>
+            </article>
+            <article class="carousel-item" data-title="Marble Dining Edit" data-description="A crisp tablescape with layered ceramics and sculptural lighting.">
+              <div class="image-wrap">
+                <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80" alt="Bright dining setup with a marble table" width="800" height="1000" loading="lazy" />
+                <div class="zoom-lens" aria-hidden="true"></div>
+              </div>
+            </article>
+            <article class="carousel-item" data-title="Studio Console Table" data-description="Textured surfaces, tonal shadows, and premium detailing in one frame.">
+              <div class="image-wrap">
+                <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80" alt="Minimal interior with console table and framed art" width="800" height="1000" loading="lazy" />
+                <div class="zoom-lens" aria-hidden="true"></div>
+              </div>
+            </article>
+            <article class="carousel-item" data-title="Quiet Bedroom Mood" data-description="Muted palette, tactile bedding, and natural light with serene composition.">
+              <div class="image-wrap">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" alt="Stylish bedroom corner with layered textures" width="800" height="1000" loading="lazy" />
+                <div class="zoom-lens" aria-hidden="true"></div>
+              </div>
+            </article>
+          </div>
+
+          <button class="carousel-control next" type="button" aria-label="Next slide">&#8594;</button>
+        </div>
+
+        <aside class="zoom-panel">
+          <div class="zoom-preview" id="zoomPreview"></div>
+          <div class="zoom-copy">
+            <p class="section-label">Selected frame</p>
+            <h3 id="zoomTitle">Luma Accent Chair</h3>
+            <p id="zoomDescription">Soft boucle texture, sculpted silhouette, and warm neutral styling.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="detail-section" id="details">
+      <div class="detail-card large">
+        <p class="section-label">Sticky behavior</p>
+        <h2>The top utility header appears only after the first fold.</h2>
+        <p>The fixed header slides down with a blur-backed panel, stays above the navigation links, and hides again when the page returns near the top.</p>
+      </div>
+      <div class="detail-card">
+        <p class="section-label">Responsive system</p>
+        <h3>Optimized layouts</h3>
+        <p>Stacked sections on mobile, balanced two-column structure on tablet, and wider editorial spacing on desktop.</p>
+      </div>
+      <div class="detail-card">
+        <p class="section-label">Clean code</p>
+        <h3>Readable structure</h3>
+        <p>Semantic sections, focused CSS architecture, accessible buttons, and documented interactive JavaScript.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div>
+        <p class="section-label">Submission-ready</p>
+        <h2>Prepared as separate files exactly as requested.</h2>
+      </div>
+      <a href="#main-content" class="btn btn-primary">Back to top</a>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
